@@ -1,4 +1,4 @@
-Backend developer at JP/Politikens Hus. I build things mostly to see if they work, then abandon them halfway through.
+Tech Lead at JP/Politikens Hus. I build things mostly to see if they work, then abandon them halfway through.
 
 Currently collecting unfinished Rust projects, and obsessively rewriting tools that already work fine.
 
